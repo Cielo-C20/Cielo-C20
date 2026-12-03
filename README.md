@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Descargar CV](https://img.shields.io/badge/Descargar_mi_CV-PDF-7C3AED?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/Cielo-C20/Cielo-C20/main/CV_Cielo_Cordero.pdf)
+
 <!--
 **Cielo-C20/Cielo-C20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
