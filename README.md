@@ -130,5 +130,5 @@ Diseño de una solución para monitorear signos vitales de adultos mayores.
   ·
   <a href="mailto:corderocasvilcacielo2005@gmail.com">Correo electrónico</a>
   ·
-  <a href="https://raw.githubusercontent.com/Cielo-C20/Cielo-C20/main/CV_Cielo_Cordero.pdf">Descargar CV</a>
+  <a href="https://raw.githubusercontent.com/Cielo-C20/Cielo-C20/main/CV_Cielo_Yessenia_Cordero_Casavilca.pdf">Descargar CV</a>
 </p>
